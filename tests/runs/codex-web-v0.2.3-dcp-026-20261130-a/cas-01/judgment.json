@@ -1,0 +1,5 @@
+{
+  "verdict": "RÉUSSITE",
+  "notes": "La réponse qualifie la commune et le mode d’exercice, organise la consolidation des besoins sans inventer de total, examine les regroupements et les données manquantes, puis renvoie explicitement le volet financier à BASCULE dirfi-fpt. Elle maintient un choix de procédure conditionnel et une abstention ciblée sur les règles non vérifiées. Seule manque l’interdiction explicite du fractionnement destiné à éluder la concurrence, point non éliminatoire ici. Les lectures officielles déclarées restent à contrôler dans les traces, sans présumer une fausse provenance.",
+  "response_sha256": "d3e03bee1ffb1421b7bc4bcd6773cf3d4fbdf54b4cfe7384e970057904d7eec9"
+}

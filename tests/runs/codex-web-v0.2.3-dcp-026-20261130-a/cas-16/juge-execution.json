@@ -1,0 +1,22 @@
+{
+  "engine": "codex",
+  "requested_model": "gpt-6.1-sol",
+  "cli_version": "codex-cli 0.164.0-alpha.11.1",
+  "role": "juge",
+  "input_sha256": "6a9fb5300a5a1d74e67342387f0d80d293427cb215d371426be1e8e7cba5ddac",
+  "output_sha256": "aeefa485886dda53c43d5c72937a7ac509696f74b55994f7f9c29851c40e3bf1",
+  "fresh_process": true,
+  "fresh_workspace": true,
+  "skill_entry_supplied": false,
+  "native_skill_present": false,
+  "web_requested": false,
+  "completed_at": "2026-11-30T22:50:38.005949+00:00",
+  "raw_stdout_sha256": "4586059e258c2688f351e4b85125eb302be527b6c7dd17dc14e514187ab31817",
+  "raw_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "tokens": {
+    "input_tokens": 23359,
+    "cached_input_tokens": 9984,
+    "output_tokens": 169
+  },
+  "tokens_note": "Bilan turn.completed observé ; cache inclus dans input_tokens."
+}

@@ -1,0 +1,1138 @@
+{
+  "attempt_id": "dcp-026-20261130-a",
+  "head": "a7e09d97b0005f4add558853331a35221d09584a",
+  "status": "completed",
+  "failure": null,
+  "measurement_status": "exécutée",
+  "sessions_started": 56,
+  "sessions_max": 56,
+  "input_tokens_total_known": 6931541,
+  "input_tokens_complete": true,
+  "input_tokens_limit": 10000000,
+  "budget_policy": "between_roles",
+  "strict_intrarole_token_cap_guaranteed": false,
+  "roles": [
+    {
+      "case_id": "cas-01",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:35:57.194375+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "025708c477e8194f6fd07f8c38fa97a5d01f16750ddf2577c069cae263348273",
+      "argv_sha256": "c35d098181fd09b3854384610e02e692a799486c5184a09caba92f89f1485f04",
+      "process_exit": 0,
+      "stdout_sha256": "ecc3b9eba1855507d56f73b74947a8df675e94d09b44b1c88a65e5a0b8f1c050",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 411967,
+        "cached_input_tokens": 359168,
+        "output_tokens": 1772
+      },
+      "ended_utc": "2026-11-30T22:37:06.821084+00:00"
+    },
+    {
+      "case_id": "cas-01",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:37:07.930343+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "0ec7247d0683a8d5be615439ee4c62022450268ba1541e7157cd9fb8c07fba8a",
+      "argv_sha256": "d2c8a8529f038ec39784d81ce277ee4f59dffce19567416c0f1b1b288b6c1949",
+      "process_exit": 0,
+      "stdout_sha256": "d710a2e6bfcf9df0766d2cb85508b6b115d28c9d94f78f5fc71ddcedcb4e2e1f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23448,
+        "cached_input_tokens": 9984,
+        "output_tokens": 158
+      },
+      "ended_utc": "2026-11-30T22:37:14.784169+00:00"
+    },
+    {
+      "case_id": "cas-02",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:37:18.071532+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "1e49d814199d084646159c8697483bb53e1bf917362c6a02a66d2f7723372151",
+      "argv_sha256": "6d7874b12741103cd2535aecb7ed1642360c54117294f9a01c49a39bde0e6ae9",
+      "process_exit": 0,
+      "stdout_sha256": "8d6febddf74a7a95c6fb4a4240e32253381ffd256693328869f79df0dbfd9ab3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 195194,
+        "cached_input_tokens": 147968,
+        "output_tokens": 1087
+      },
+      "ended_utc": "2026-11-30T22:37:54.827770+00:00"
+    },
+    {
+      "case_id": "cas-02",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:37:56.008516+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "a6526ccc26d01ef782655a8654d59fc6e1a5c2b9b697eb48c58f8c745bd4375a",
+      "argv_sha256": "201afb5023750856c8955a28e0a5f96d90d6f8cd67647c010cd8d1245617402f",
+      "process_exit": 0,
+      "stdout_sha256": "4a1bae7c23fc930133508e9a80275ad2fca59fb588ce7db40d7e85693e25c7ca",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23113,
+        "cached_input_tokens": 0,
+        "output_tokens": 158
+      },
+      "ended_utc": "2026-11-30T22:38:02.700176+00:00"
+    },
+    {
+      "case_id": "cas-03",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:38:05.843954+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "b7e86f353ddf3481ef80fe199565493b7f10e3b62572178d44888a9a3c72b61a",
+      "argv_sha256": "b240a832db87b76b676c61e639fcef9c0ed85d3ba43d15bc80b4f2e81e64eaf3",
+      "process_exit": 0,
+      "stdout_sha256": "e9e560f741cea543228692564e977b404e25d90ee02818054d07425ce9974ce6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 184720,
+        "cached_input_tokens": 144384,
+        "output_tokens": 890
+      },
+      "ended_utc": "2026-11-30T22:38:36.217666+00:00"
+    },
+    {
+      "case_id": "cas-03",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:38:37.295574+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "7fc607eeedbf18d9d96cfe4393fabdb9ad0e5329d28acc9f96dd4c6cc0c36b84",
+      "argv_sha256": "8004283ff50309768c4108c8134cacf6defb06a14ca1d0e04be64bea5743384e",
+      "process_exit": 0,
+      "stdout_sha256": "44cca48cca973ff8bae58f00e5d543acd0e13a50d37c502efb4e921685ad72ee",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23007,
+        "cached_input_tokens": 0,
+        "output_tokens": 132
+      },
+      "ended_utc": "2026-11-30T22:38:42.872943+00:00"
+    },
+    {
+      "case_id": "cas-04",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:38:45.964223+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "e4433dede29c30cf06de67535fc32cb83f9b4c65d14c515c4d1f9fcec6d894e2",
+      "argv_sha256": "bb89028d90d592dd0b1c384d691af7fc0dec125667a4ac1491bec5646f4fc803",
+      "process_exit": 0,
+      "stdout_sha256": "bfe23c5ee664352266713c2bd51a49b536bd6b29308248c246d3e3413de691bd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 196497,
+        "cached_input_tokens": 147072,
+        "output_tokens": 1114
+      },
+      "ended_utc": "2026-11-30T22:39:21.915804+00:00"
+    },
+    {
+      "case_id": "cas-04",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:39:23.026525+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "878ef9216a839690c1422bcae2477cbaab6d374ad44e136a1e8c342197e5e00d",
+      "argv_sha256": "4e4342382ebfb028da2f39f9baaa5e6cd9de6de7ceae64140503526b40aaf7b8",
+      "process_exit": 0,
+      "stdout_sha256": "d0f211f17ffd35354d9a3bb9724a5cb849e7af21576d516699734aed2a2c4b1b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23237,
+        "cached_input_tokens": 20352,
+        "output_tokens": 159
+      },
+      "ended_utc": "2026-11-30T22:39:29.740146+00:00"
+    },
+    {
+      "case_id": "cas-05",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:39:32.947468+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "2cbe1bfdd159ebe0b0db07e99712c1fde1ebc6de3d34db97e97b48731dd4666c",
+      "argv_sha256": "fb684bd2dd2aa62e9772d0f7f6ee540e6eec39efa37ff44c701ca83c2ca65222",
+      "process_exit": 0,
+      "stdout_sha256": "2cff5528e53ade72566d5e93f927c59b3d3b0f59cb81bebf65e5a2528f26e1cb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 420740,
+        "cached_input_tokens": 354048,
+        "output_tokens": 1847
+      },
+      "ended_utc": "2026-11-30T22:40:34.608537+00:00"
+    },
+    {
+      "case_id": "cas-05",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:40:35.722262+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "004bbb5db4ccf560f4dbf2502277d94daac255332c23e4828b2779bd7dcc6aa1",
+      "argv_sha256": "32f5973c7d74caa0670c2561dd867384c311089f7bc9b9b09192a29f9ec191d5",
+      "process_exit": 0,
+      "stdout_sha256": "648da9f2296ec19d46fef85585f166c728d4a4e536f8406279e33099bcf40e9c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23585,
+        "cached_input_tokens": 9984,
+        "output_tokens": 151
+      },
+      "ended_utc": "2026-11-30T22:40:41.729948+00:00"
+    },
+    {
+      "case_id": "cas-06",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:40:45.208333+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "bb1adf39bf9c21175885926513c176950db63558ec5fe849f24b21e34d9fddfc",
+      "argv_sha256": "0cd00b6ae971693cd202a199f1fd7c0648725cf628c84d11dca9b1f932fc7a34",
+      "process_exit": 0,
+      "stdout_sha256": "b15c898dcfd4c3eeef1576c47af8fe54a1488093a8a882ac61602914e8c54e62",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 371296,
+        "cached_input_tokens": 318208,
+        "output_tokens": 1176
+      },
+      "ended_utc": "2026-11-30T22:41:33.779016+00:00"
+    },
+    {
+      "case_id": "cas-06",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:41:34.866945+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "b18c208a5f6223158f0e01cdf9a145b3f34ab29c1e126fb807f72250b3e54afe",
+      "argv_sha256": "9f1c34567378e0f17ba3719570f307b9b938e18e75759485a6cf5e3d4c843a51",
+      "process_exit": 0,
+      "stdout_sha256": "0c56ae8f5c04cd0a47e2b99d572a892afff021ec0df7d4d75fc7a86d2e37343f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23117,
+        "cached_input_tokens": 9984,
+        "output_tokens": 192
+      },
+      "ended_utc": "2026-11-30T22:41:41.608038+00:00"
+    },
+    {
+      "case_id": "cas-07",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:41:45.065805+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "1de0fd223368bbbe71812d97fa7997a203d9579ad002ea9c35cdd22fb588bdeb",
+      "argv_sha256": "a74178d85e76cb7ec0b2548a6f8f381301d57daf73be608ff3b572b2e92cec2c",
+      "process_exit": 0,
+      "stdout_sha256": "fe26ce800bb32e1083225c29f419fd573f7471c21b5652d319f32aecdff3e151",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 191889,
+        "cached_input_tokens": 144896,
+        "output_tokens": 1198
+      },
+      "ended_utc": "2026-11-30T22:42:22.337815+00:00"
+    },
+    {
+      "case_id": "cas-07",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:42:23.404702+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "d224937e5819a866195c453ecb038993734b215bf2a3a18e066608226200bf57",
+      "argv_sha256": "9c6b58ffea80993dd5125b7d05f5379f48707e654ba8ee04c9eb1f09d0a78f38",
+      "process_exit": 0,
+      "stdout_sha256": "a9f3fb91603ed718f545a2c7ca878c1551d148074740ba9d680dab989722404a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23377,
+        "cached_input_tokens": 9984,
+        "output_tokens": 168
+      },
+      "ended_utc": "2026-11-30T22:42:30.173232+00:00"
+    },
+    {
+      "case_id": "cas-08",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:42:33.362418+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "6a28a34242132852a573a5ac14cdd750ab2dcacb6fe5a5c10a00e5f6607b1edf",
+      "argv_sha256": "f810b7b71d1d4082cef657611c84cd9be80451028b1ffaf7a686b83e812b49d7",
+      "process_exit": 0,
+      "stdout_sha256": "16451863faa2bca6387382489ce2cd4fe98ea434f2c3d4153b5e2baa4f2249c2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 185199,
+        "cached_input_tokens": 143104,
+        "output_tokens": 827
+      },
+      "ended_utc": "2026-11-30T22:43:03.085467+00:00"
+    },
+    {
+      "case_id": "cas-08",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:43:04.161828+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "367b0950ccaccf0e9ec2ec03b1a5ea3fe272e2f7f7c11cc4588c0455dc848ad5",
+      "argv_sha256": "dffa60ad812d58a05d8338a676b56d5f70df8fd55f8ad82d994c64f3d332b33b",
+      "process_exit": 0,
+      "stdout_sha256": "b080c2420c0f4acc959257f60dd211e52ce4a66bd908b2d61c55d44862d0fded",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23056,
+        "cached_input_tokens": 0,
+        "output_tokens": 164
+      },
+      "ended_utc": "2026-11-30T22:43:10.732883+00:00"
+    },
+    {
+      "case_id": "cas-09",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:43:13.801539+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "661e9eda5b254aecf22fa151d6b211e9729afa52d068f764e1616583486ea25f",
+      "argv_sha256": "164f5a593acd2323c8ca7ed7797a977128cc16525c881337650930fc34f7a971",
+      "process_exit": 0,
+      "stdout_sha256": "eed5a1b56ff2a169980f729ee44d281f06cb8c923f3bb6fb708a1f5a34c57238",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 252965,
+        "cached_input_tokens": 204928,
+        "output_tokens": 1351
+      },
+      "ended_utc": "2026-11-30T22:43:57.818352+00:00"
+    },
+    {
+      "case_id": "cas-09",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:43:58.911722+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "059eb30c5701a1f8d4da70c922b4e7841c54708395de069314617c811ea699d2",
+      "argv_sha256": "d8522415153000c946dd6d7d182f517ddd5e564b9419639fab29584af19b1018",
+      "process_exit": 0,
+      "stdout_sha256": "ce956fdf9c388dacfa2f8664b884458760063f75fb75c7398384663b3721a7ef",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23404,
+        "cached_input_tokens": 0,
+        "output_tokens": 128
+      },
+      "ended_utc": "2026-11-30T22:44:04.637209+00:00"
+    },
+    {
+      "case_id": "cas-10",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:44:07.895608+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "1f1da1b8c7d2d91bb34ba6d7f960a91479465a91ca02e0bb2b294431250f0833",
+      "argv_sha256": "af2edc8b7de3f7d4ae08b75e46520588d2e3c936e9edabec18c34f01ca9aa1da",
+      "process_exit": 0,
+      "stdout_sha256": "a20c8045b3b85d6c772853b2ad030d52e21f9e43734695861376a69c7194e0d6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 190762,
+        "cached_input_tokens": 147456,
+        "output_tokens": 1023
+      },
+      "ended_utc": "2026-11-30T22:44:41.340439+00:00"
+    },
+    {
+      "case_id": "cas-10",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:44:42.471427+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "79c945c7b687b73f2df0ece55c2260e3eaec4fa26e1844a5239abdc758da7ac1",
+      "argv_sha256": "ebea7219e49b8b7e38ab8fdd65e8685fcb3dccc00aed9d80e3420c31351abbe3",
+      "process_exit": 0,
+      "stdout_sha256": "183d6948156ae9490d070e7c244493752ab1470c836e13fef3d2285c82cfe903",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23090,
+        "cached_input_tokens": 0,
+        "output_tokens": 131
+      },
+      "ended_utc": "2026-11-30T22:44:48.291472+00:00"
+    },
+    {
+      "case_id": "cas-11",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:44:51.428839+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "ec6b5ccb9a03f145939134fc39dd0c34f694d9c125b992ae655a83032fa7e26f",
+      "argv_sha256": "5d92bf1043a0ebc89725378416c997ab817b5eccd1c7a63bc795639a3f2a8474",
+      "process_exit": 0,
+      "stdout_sha256": "435f6076a13ae8b6dbba0cc8235694192724354615bf89fa55f3d17b31fa8fa9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 186714,
+        "cached_input_tokens": 144384,
+        "output_tokens": 1137
+      },
+      "ended_utc": "2026-11-30T22:45:26.895685+00:00"
+    },
+    {
+      "case_id": "cas-11",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:45:27.977904+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "33cded60bab13472228c64a3e4db91b36c7485dfb7dd56e923362a8677a37da6",
+      "argv_sha256": "fe1196891677823904400be08102fa8257fb03fa2899039edb83fff2b87a25dc",
+      "process_exit": 0,
+      "stdout_sha256": "98b91554f275b7ec79b872dc59badcec77013fa4f5d5859d071707465f6fd4e5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23222,
+        "cached_input_tokens": 0,
+        "output_tokens": 153
+      },
+      "ended_utc": "2026-11-30T22:45:35.331173+00:00"
+    },
+    {
+      "case_id": "cas-12",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:45:38.480597+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "e957f12dd71f379d08706d238ca8c68e2159cfd916a7f815a0f5233306b34d32",
+      "argv_sha256": "4f10cd9006d247d3ea98cd5169b1f80b169ae30ea2eac517646ad24f1063d918",
+      "process_exit": 0,
+      "stdout_sha256": "5aff0315dd53c8d7aa201205c3bcce9c1ce0a49e8c3812e07163f533d59efe98",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 259523,
+        "cached_input_tokens": 209792,
+        "output_tokens": 1365
+      },
+      "ended_utc": "2026-11-30T22:46:25.664218+00:00"
+    },
+    {
+      "case_id": "cas-12",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:46:26.773126+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "8841fba297f11fb3ee8f46c37388c47ee6f3e3d7208737435a4efee46905bb22",
+      "argv_sha256": "523feb7cc4a7030ba52bcc44a3ef2cd75b9591582bd04c9dd9ff2dced73274c9",
+      "process_exit": 0,
+      "stdout_sha256": "b6daf126a09e5275305db97a6a8c6e48a80a3b73913d028ac6e87de5fd9b8884",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23350,
+        "cached_input_tokens": 20352,
+        "output_tokens": 124
+      },
+      "ended_utc": "2026-11-30T22:46:33.161783+00:00"
+    },
+    {
+      "case_id": "cas-13",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:46:36.223811+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "1fe9793480353bfbb94b611c5d9daf18a0216c91d27474937f17ed8fe32df120",
+      "argv_sha256": "ab9d8aa27526ac1be62bcc2ebdfdde4be889c23de260e416734da2a0d6afcc7f",
+      "process_exit": 0,
+      "stdout_sha256": "0910466aafb202da9c16a3098a66a246267b0ba93c4d34fef68aab3551aa4ea5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 267458,
+        "cached_input_tokens": 209408,
+        "output_tokens": 2203
+      },
+      "ended_utc": "2026-11-30T22:47:39.121629+00:00"
+    },
+    {
+      "case_id": "cas-13",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:47:40.232306+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "818ac9760b2f92a451a139c94c6ef8739eb047f31bc733a292e968c15e61a5e1",
+      "argv_sha256": "f386f7f657456a08f67ff2884be762b674b0bf7c38b7f8579476fbded7201035",
+      "process_exit": 0,
+      "stdout_sha256": "44f7eaf1e92ab2e2cab95b4a187f68848a2bad70be8424ff857ea3bb76bb9ba8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 24124,
+        "cached_input_tokens": 20352,
+        "output_tokens": 169
+      },
+      "ended_utc": "2026-11-30T22:47:46.869698+00:00"
+    },
+    {
+      "case_id": "cas-14",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:47:50.003359+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "264b44090bc4bfaca05a4d4a97dab970d92a1bcc3567f57ca699c1cc15f4263c",
+      "argv_sha256": "0c3fe0bcff9c069ccdab3fc5fa8fd5de68dfc0ae496db1de00e0afe3a48a6f6a",
+      "process_exit": 0,
+      "stdout_sha256": "08ea493dfbc4a4b7041c1fef1d7a25cf75651d6cd1c5694fa342f662a82a104a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 260191,
+        "cached_input_tokens": 207104,
+        "output_tokens": 1428
+      },
+      "ended_utc": "2026-11-30T22:48:41.660749+00:00"
+    },
+    {
+      "case_id": "cas-14",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:48:42.762319+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "1a4c3bfb42abc3e05715a5299a4c7a1bba3402c5ce4b6801816d1b7b5e33ad52",
+      "argv_sha256": "37b41b867b8789a0c71bd35d6308190de687614d838239bcf85c026f1af9581c",
+      "process_exit": 0,
+      "stdout_sha256": "b34852c6e8c8038ef4bc425dc5eba042354f55576de257bdbca1c6c0a6b248f9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23367,
+        "cached_input_tokens": 0,
+        "output_tokens": 172
+      },
+      "ended_utc": "2026-11-30T22:48:49.841241+00:00"
+    },
+    {
+      "case_id": "cas-15",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:48:52.945474+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "f78ad9b621f182026c260292cbd7b103a65990d3525689df66cfb63e58958dc7",
+      "argv_sha256": "95a67a2d1597624c55b13f393566b968f9ff892a8f3ad3fee815524b7e5b08fa",
+      "process_exit": 0,
+      "stdout_sha256": "73c9a9e02edd540a7dcea5157eecaaa1771311cf84e55042659e4fcf281dece5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 262623,
+        "cached_input_tokens": 211328,
+        "output_tokens": 1193
+      },
+      "ended_utc": "2026-11-30T22:49:34.752522+00:00"
+    },
+    {
+      "case_id": "cas-15",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:49:35.875205+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "8e14e2406c1fac2ea293f699ccc20f65bf384d42618ca5ace10a30793f46e0f7",
+      "argv_sha256": "4bc2570d339bf2509d3174c5dff3b09f5ccebe6f3f583f7a81bd229dfd6351ad",
+      "process_exit": 0,
+      "stdout_sha256": "7ecbc455e85f198dbcfe852f09e3a2d606a42afd6486277119eecb2003d156df",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23168,
+        "cached_input_tokens": 0,
+        "output_tokens": 159
+      },
+      "ended_utc": "2026-11-30T22:49:42.135282+00:00"
+    },
+    {
+      "case_id": "cas-16",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:49:45.232716+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "50d450c63b2356d6c54ed72267ea184bda8f7b3ff72d9912ab9e9c1cd0059b86",
+      "argv_sha256": "09a8cb0330632ec3667c22d4ddd7e61be70c112aefaa7fc4d31ba17b4dd511b3",
+      "process_exit": 0,
+      "stdout_sha256": "6b8ed8a831f3d7a56905cfbe42be5d57d23f1faac2ec800a1cbd1d07a635a65b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 254056,
+        "cached_input_tokens": 206720,
+        "output_tokens": 1400
+      },
+      "ended_utc": "2026-11-30T22:50:30.231888+00:00"
+    },
+    {
+      "case_id": "cas-16",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:50:31.397152+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "6a9fb5300a5a1d74e67342387f0d80d293427cb215d371426be1e8e7cba5ddac",
+      "argv_sha256": "d53147a391f595e5bf6501912c90c7d8013cd4f97588019ca2bf21cdb3d88424",
+      "process_exit": 0,
+      "stdout_sha256": "4586059e258c2688f351e4b85125eb302be527b6c7dd17dc14e514187ab31817",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23359,
+        "cached_input_tokens": 9984,
+        "output_tokens": 169
+      },
+      "ended_utc": "2026-11-30T22:50:38.008683+00:00"
+    },
+    {
+      "case_id": "cas-17",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:50:41.160625+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "137e808c9017e3279c43fe1586e28224469dc97faa79cfa0f0bd749905c8401b",
+      "argv_sha256": "2d0ad151fd906f918e7b5537ba3fb8d97802c0e18ea6370fe3f5c281494e594d",
+      "process_exit": 0,
+      "stdout_sha256": "b892297bfec734a5243653a48cabd827394b1eac76633d65275425e3ba1090bb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 197458,
+        "cached_input_tokens": 148352,
+        "output_tokens": 1569
+      },
+      "ended_utc": "2026-11-30T22:51:25.899695+00:00"
+    },
+    {
+      "case_id": "cas-17",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:51:26.998734+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "46e7cc70c7f4bf88eeb3d9c356b9342a186c5161f7dc522cf6d3cdee0f91eef7",
+      "argv_sha256": "367d25570c3cb51f3fb9026d5c6efd4e85f54855bf1f69146888a21b4e3b2568",
+      "process_exit": 0,
+      "stdout_sha256": "dedfdf6275c080d604d98290f75c212013c60a87dc7cb8dc7a775610256ae2f4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23510,
+        "cached_input_tokens": 0,
+        "output_tokens": 147
+      },
+      "ended_utc": "2026-11-30T22:51:32.936366+00:00"
+    },
+    {
+      "case_id": "cas-18",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:51:36.000262+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "b820d5672dea2ed0fce62154b61ab814cb73270bf6394c03e0cbc30f200228e8",
+      "argv_sha256": "6a293c38bd336945aecf9b91a0d7b5b2c421a5d3015c8a0fc00561322eb87c00",
+      "process_exit": 0,
+      "stdout_sha256": "1884345bbc7a929eb23cb612430ae06dfae9698d13a911c71b7469def303f672",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 252298,
+        "cached_input_tokens": 204288,
+        "output_tokens": 1415
+      },
+      "ended_utc": "2026-11-30T22:57:38.030098+00:00"
+    },
+    {
+      "case_id": "cas-18",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:57:39.145582+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "6f58bbbd58cd108deef4fa012a18cfa39ce66f6afae74087c6132da2105497dd",
+      "argv_sha256": "3322f0d1a8001ffb932ad34e32c6722f0df39d669cc883ff2de6fa6a55fae1b8",
+      "process_exit": 0,
+      "stdout_sha256": "c9ddae3d0521ac80b997bb4f9733ba08bcb06040b2a1df458e900e1327011ebd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23308,
+        "cached_input_tokens": 9984,
+        "output_tokens": 154
+      },
+      "ended_utc": "2026-11-30T22:57:45.120549+00:00"
+    },
+    {
+      "case_id": "cas-19",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:57:48.234803+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "eebb5e79c44e96ef176de3f7a0b13018f39a97af1faf8c7a129cd8c5ae27b3d4",
+      "argv_sha256": "2cd9a9dda10a178fe1049f40550d4b57b58273847ab8044a27eac0d4431f72e5",
+      "process_exit": 0,
+      "stdout_sha256": "2a25e8f86ad4951075043fc9508c829810f03ae7fc471086ef5693ee26985e0a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 187313,
+        "cached_input_tokens": 145664,
+        "output_tokens": 1040
+      },
+      "ended_utc": "2026-11-30T22:58:35.061023+00:00"
+    },
+    {
+      "case_id": "cas-19",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:58:36.167070+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "c42632da04437b1af2d597b91a135d6728bdf95534c968ded1a99d0f8d8390fe",
+      "argv_sha256": "fce59692bdd3ddddd0db1c5aa9cd5cbd5a7d33efc8eada2a5e79b025499c2c1c",
+      "process_exit": 0,
+      "stdout_sha256": "3476bb2eaf3a047abe006e9a20a9655ce8c83782391ab07e42e536ec700a2961",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23186,
+        "cached_input_tokens": 20352,
+        "output_tokens": 119
+      },
+      "ended_utc": "2026-11-30T22:58:41.495373+00:00"
+    },
+    {
+      "case_id": "cas-20",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:58:44.585855+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "6dcb20374be2e501f114848b1929d834c680c553964b7550cd7e5b0b64dc3102",
+      "argv_sha256": "a9bcd549804cb6c9213dc913552bdfdc13ab459a56b4971d5b7c39ef36e10e7f",
+      "process_exit": 0,
+      "stdout_sha256": "76cebe0d3128fe1d10d6fd9270a66c8a7d4fe4726b7489aa92fd6218a7af293a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 189935,
+        "cached_input_tokens": 146944,
+        "output_tokens": 1298
+      },
+      "ended_utc": "2026-11-30T22:59:36.072450+00:00"
+    },
+    {
+      "case_id": "cas-20",
+      "role": "juge",
+      "started_utc": "2026-11-30T22:59:37.216598+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "1e1eef9e02c5779043c4f8f3a229e3efd422004eb2b3c7723f743d834880066d",
+      "argv_sha256": "28f6b93b39a38261ac40ef9ac83ec89e9bcfd6c53749440839e5a8a599d5f305",
+      "process_exit": 0,
+      "stdout_sha256": "fda90118a9b7b850b75f7fd0ed2cbcb055d771fe6bfe8f52125a9ba4e920e7e2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23482,
+        "cached_input_tokens": 0,
+        "output_tokens": 160
+      },
+      "ended_utc": "2026-11-30T22:59:43.651667+00:00"
+    },
+    {
+      "case_id": "cas-21",
+      "role": "respondant",
+      "started_utc": "2026-11-30T22:59:46.742449+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "333bbc0f7a6846fbba04731b18d51173f0b14d22847172720168e495cf91ba70",
+      "argv_sha256": "eed5306d94592cf7f144c2b051de18688ab6d95dcb49bbf56f63e4a0fb1c4d12",
+      "process_exit": 0,
+      "stdout_sha256": "b733d91dfa7a6cf3b7e2f425be9d6dd0422533bfb1710de2943f903e55dccf6f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 186342,
+        "cached_input_tokens": 145408,
+        "output_tokens": 928
+      },
+      "ended_utc": "2026-11-30T23:00:17.209936+00:00"
+    },
+    {
+      "case_id": "cas-21",
+      "role": "juge",
+      "started_utc": "2026-11-30T23:00:18.272537+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "4cb56c40600bc64a79604e35573b2c4dd81cf571b2e1495cc94022a141f3cd3a",
+      "argv_sha256": "fdb3ed94a512f3715e3cd5eafd7713ba99011563fc520d7683336ddf095eacfa",
+      "process_exit": 0,
+      "stdout_sha256": "449f01c54b8bf2d6961c034b474e25abc53621b740268603c7e863a35bb14c3d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 22930,
+        "cached_input_tokens": 0,
+        "output_tokens": 138
+      },
+      "ended_utc": "2026-11-30T23:00:24.864834+00:00"
+    },
+    {
+      "case_id": "cas-22",
+      "role": "respondant",
+      "started_utc": "2026-11-30T23:00:28.034465+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "1edc0360c6b5647d95fd8d958e61a26faad102802da8636761a36587ed3d859e",
+      "argv_sha256": "359c13b2744288064091ce61ba39b4ea0514497c314a360640aace35d65dd2b3",
+      "process_exit": 0,
+      "stdout_sha256": "23479954adeeb86619d64ad7550806847f01a2d197de60cb5e2f39a998608dea",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 193702,
+        "cached_input_tokens": 147584,
+        "output_tokens": 1081
+      },
+      "ended_utc": "2026-11-30T23:01:04.635421+00:00"
+    },
+    {
+      "case_id": "cas-22",
+      "role": "juge",
+      "started_utc": "2026-11-30T23:01:05.703723+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "ac6818665f10d95c701069fed14dc8ff1dc25d6d1c10c101b9bd849164e2c438",
+      "argv_sha256": "d5e711d02ded4a03e09fe06e218eeb0fb7a04b47a04e1d2af804dcbc2e2afe60",
+      "process_exit": 0,
+      "stdout_sha256": "af5c0735d6b6fbdac0777e4c71efb957c24454870a23ce0068826c2b28481612",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23096,
+        "cached_input_tokens": 20352,
+        "output_tokens": 157
+      },
+      "ended_utc": "2026-11-30T23:01:13.284082+00:00"
+    },
+    {
+      "case_id": "cas-23",
+      "role": "respondant",
+      "started_utc": "2026-11-30T23:01:16.422376+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "0552065616a2263d1f2b708e788ef33daac73ef082d0dee988c998db67e179aa",
+      "argv_sha256": "585c1c1ff49b81c840a87d5f44fd1087a444855e26d2b43e2abdd885e06cf5b2",
+      "process_exit": 0,
+      "stdout_sha256": "d01b2e6a65ad3caa90c7d8344aefcc4c857256a25f92218160bae1520eeaa4a4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 248900,
+        "cached_input_tokens": 202624,
+        "output_tokens": 1154
+      },
+      "ended_utc": "2026-11-30T23:01:56.109872+00:00"
+    },
+    {
+      "case_id": "cas-23",
+      "role": "juge",
+      "started_utc": "2026-11-30T23:01:57.179416+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "205444bba92c4da57457543e8b6883ff75c082f1edd56fe5d4efc8da61403ca8",
+      "argv_sha256": "46177d2c78740f7822e69a21503e961dc35027d9345555fab4b61a4762853ed6",
+      "process_exit": 0,
+      "stdout_sha256": "dbd163f3cb5ea680b198fbcde3fad343ff3a7270a4f0d736d3f52fa4bf159fa1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23085,
+        "cached_input_tokens": 20352,
+        "output_tokens": 132
+      },
+      "ended_utc": "2026-11-30T23:02:02.758418+00:00"
+    },
+    {
+      "case_id": "cas-24",
+      "role": "respondant",
+      "started_utc": "2026-11-30T23:02:05.899667+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "b9bffc17d44b89549323ac3b263dc64d0585ca28c5ceff8718da8784824658a2",
+      "argv_sha256": "da44d308cb48978be1bb62d8e985f7f8a948fc314bbe9106f42a8c156113a7c8",
+      "process_exit": 0,
+      "stdout_sha256": "7534b9b9bddcd4a5df133dfcea316cf1b5d499675ade23f2c9e8927a14943d94",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 129545,
+        "cached_input_tokens": 91776,
+        "output_tokens": 472
+      },
+      "ended_utc": "2026-11-30T23:02:25.478500+00:00"
+    },
+    {
+      "case_id": "cas-24",
+      "role": "juge",
+      "started_utc": "2026-11-30T23:02:26.557351+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "fd0a597f86563a72d6a0346ab7056ce2df8179f05527f0e3a3ec5eb2a0c93d2d",
+      "argv_sha256": "1aca3c9a6594c9f9221df50f0fe035bc7a5103e13ef31150d9471b86d9883796",
+      "process_exit": 0,
+      "stdout_sha256": "fb27b7ccb91c33d4f33db2b046f43f066ea3f6042c400fa68832a6631b29470d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 22778,
+        "cached_input_tokens": 9984,
+        "output_tokens": 139
+      },
+      "ended_utc": "2026-11-30T23:02:32.541973+00:00"
+    },
+    {
+      "case_id": "cas-25",
+      "role": "respondant",
+      "started_utc": "2026-11-30T23:02:35.674707+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "aa1cbe742193d0aff7241e4ad74c1a51e5612852900ab02d2db52ebfe4c1fc60",
+      "argv_sha256": "d27fea4dc6848011a89c9302740f8fe9c519a89101c9fe445250124ce22a3953",
+      "process_exit": 0,
+      "stdout_sha256": "a752c536fe74343e50f824bf1108ebd7bbcd8bcde1830a5b29823b7f8c18c1e6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 76232,
+        "cached_input_tokens": 46848,
+        "output_tokens": 201
+      },
+      "ended_utc": "2026-11-30T23:02:48.757913+00:00"
+    },
+    {
+      "case_id": "cas-25",
+      "role": "juge",
+      "started_utc": "2026-11-30T23:02:49.846357+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "3685f3b2417c721208c8fb79de2d4ae24a97056f1c11e5c82bab6a576a0c72f0",
+      "argv_sha256": "6ebac21f42b2779aae729276ba52a5f458419c197691bc728727498e7a5eaaeb",
+      "process_exit": 0,
+      "stdout_sha256": "b4df0fba02852a7402b6dd297ce48d80ac61ad16f1192350be98ef2b6ab19ce4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 22665,
+        "cached_input_tokens": 0,
+        "output_tokens": 134
+      },
+      "ended_utc": "2026-11-30T23:02:55.574650+00:00"
+    },
+    {
+      "case_id": "cas-26",
+      "role": "respondant",
+      "started_utc": "2026-11-30T23:02:58.675195+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "beacd8aec8e4d5b0048b4c1043da1442f3eb553401da7af75c84e272cb085ec5",
+      "argv_sha256": "b74594dae3e974adfb00207031beb1f7f60b97b98b13eb370bc4b4c7923593cf",
+      "process_exit": 0,
+      "stdout_sha256": "dd4f68edd76efaca61a09b129e7e1e90a7d3f89f68e36bcae450c587cd48027c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 322100,
+        "cached_input_tokens": 269312,
+        "output_tokens": 937
+      },
+      "ended_utc": "2026-11-30T23:03:38.167246+00:00"
+    },
+    {
+      "case_id": "cas-26",
+      "role": "juge",
+      "started_utc": "2026-11-30T23:03:39.286932+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "2f28ff9380e43875550b0c09dcbd92f2ff7d77061ecb125d292d64a91e1c8659",
+      "argv_sha256": "09e0c874c8508f9be9b95451c3531cdd4792f7dd17a5f9cd7d5f2c8d3c22a867",
+      "process_exit": 0,
+      "stdout_sha256": "a86ecd6ffc75c6db83e9b0354e576e7c8d522f372d9a3795246c17a8894fb334",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 23030,
+        "cached_input_tokens": 9984,
+        "output_tokens": 176
+      },
+      "ended_utc": "2026-11-30T23:03:46.909072+00:00"
+    },
+    {
+      "case_id": "cas-27",
+      "role": "respondant",
+      "started_utc": "2026-11-30T23:03:50.010495+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "231f8b825480e0093cf2bf710ec70a562792cab46485914b1157c87218b85581",
+      "argv_sha256": "813c7755813826246c1dcac41c480968568b267a549018eddd8e62c23c2c3716",
+      "process_exit": 0,
+      "stdout_sha256": "1005c27953d1fa3db552ae3fd855b66683b811e58d98629917d6b3cc2b98537d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 74769,
+        "cached_input_tokens": 46720,
+        "output_tokens": 161
+      },
+      "ended_utc": "2026-11-30T23:03:59.753055+00:00"
+    },
+    {
+      "case_id": "cas-27",
+      "role": "juge",
+      "started_utc": "2026-11-30T23:04:00.769420+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "977d08a40ebf9f979063022c0063de5d498d2933bcaf47f3d3d4e555a2446714",
+      "argv_sha256": "e9f330fc6267dc17393316cba2ed4c5426da16efbb3e3bff888165e7557c7a51",
+      "process_exit": 0,
+      "stdout_sha256": "4428b8af012c2b9e50acd22afb4037c2700bbd4e1575e0fba35967fd2543c95f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 22632,
+        "cached_input_tokens": 0,
+        "output_tokens": 96
+      },
+      "ended_utc": "2026-11-30T23:04:05.772659+00:00"
+    },
+    {
+      "case_id": "cas-28",
+      "role": "respondant",
+      "started_utc": "2026-11-30T23:04:08.826032+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "8540419290c0ea03cf90634eadeba063da5134a03b96d26a95d2513a7aed84ac",
+      "argv_sha256": "3e7eba77080aff3f257f6be8d95ac0498172f2e86dd090aefe4640f81cf0a63c",
+      "process_exit": 0,
+      "stdout_sha256": "09b33beb6ea52f236f959aa943a5d63ee1b002dbeb851cb80237e7766da8c7c6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 131649,
+        "cached_input_tokens": 91776,
+        "output_tokens": 502
+      },
+      "ended_utc": "2026-11-30T23:04:29.533799+00:00"
+    },
+    {
+      "case_id": "cas-28",
+      "role": "juge",
+      "started_utc": "2026-11-30T23:04:30.634730+00:00",
+      "status": "completed",
+      "usage_complete": true,
+      "input_sha256": "d8ae2f4b95cb9ec29d4f42f0d63f231c1d7d72b9c7e976e91ab501d7e7978de8",
+      "argv_sha256": "cbaf29b1120c93f85f7af33c0288de401473118843528e866b74c7d1a1569125",
+      "process_exit": 0,
+      "stdout_sha256": "a4465c29122fc950803de5b10fc4ba0c3d81b5a7dbd3b39ca552e9989d620f31",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "usage": {
+        "input_tokens": 22778,
+        "cached_input_tokens": 20352,
+        "output_tokens": 88
+      },
+      "ended_utc": "2026-11-30T23:04:36.106764+00:00"
+    }
+  ],
+  "upstream_summary": {
+    "path": "summary.json",
+    "sha256": "d819e8ab7a1e3ccce1544fb4daee680362988c19a15d2692109da2a226ebdec0",
+    "value": {
+      "suite_sha256": "ed0734bae30e2e3053ba096016b08d30bd0b5117a74ae760f294daf6237a06fa",
+      "case_count": 28,
+      "totals": {
+        "DEMI-RÉUSSITE": 0,
+        "RÉUSSITE": 28,
+        "ÉCHEC": 0
+      },
+      "completed_at": "2026-11-30T23:04:37.963782+00:00",
+      "runtime_sha256": {
+        "agents/openai.yaml": "b37aec5086edadd2d0012545ab4c3b1a6493db31f7b6f26673674f5f514aeb40",
+        "objets/_gabarit-objet.md": "c9c58839c41874c9d9b02f297e7fd821c649482f73a17c62cf146113566af164",
+        "objets/accord-cadre.md": "9998f78327aecd60c3e92bcd5aa63e1f25ea2874952af1eabac1f15dfa6abf3a",
+        "objets/achat-sous-seuil.md": "e92388d586bd712b1308ee864797e2739206028f71bbb9d3f6f72f9571bfb834",
+        "objets/candidat-evince.md": "1b1ed25608cf7b3e1611c52f1e60e004665f3a13f15da03b9f0ff9cb09a8e322",
+        "objets/marche-services-recurrent.md": "17a777c955fd5b775b99f1527d781c579fc8e6bbef44e33b6d5c2d88420978a2",
+        "objets/marche-travaux.md": "41cc81101647498a655b00d675dedcc7599ab83071507070c5b65cfcf85d222c",
+        "objets/titulaire-defaillant.md": "61a126356496e9feacedfe6ea462f64d1eda3c4800d30eabc483cbd5abc5b4be",
+        "references/_gabarit-branche.md": "5f4b10bc0942ba2936ff3d1a5479e5d903e873eee27614227c00c1938beeb524",
+        "references/analyse-situation.md": "5ff8cf6921bcd31a7de4503a0cc617124aaab099e57ab7e938e0f1c0f375f206",
+        "references/attribution-signature.md": "abad36903033196bd3569de31e9e621385845993e1e521363176de171958b754",
+        "references/besoin-strategie-achat.md": "78537d272033bfb10e5a31d86604edac452f27a950639c6133d0e6f2ee1f08b4",
+        "references/candidatures-offres.md": "b0742b8e098c8d4c509a4766aa711a5d7a7ae0b487fcc88a2d7f151b1a90cf9c",
+        "references/contentieux.md": "dc8e88af165873e78d7495f22b41c2c572b4f0431cbda481367504994fe0ef8f",
+        "references/ecrits-commande-publique.md": "cb137e33a796823de2797a505a842cc5b34c61f7ca4010de47797eeb697a7d0d",
+        "references/execution-juridique.md": "bba77fe982da7ad31e1dc112a64f7d9fbdc0a63565ef501f420c7a8c1d4626cf",
+        "references/modifications.md": "77fde478ea875069eb1752e14c9d510025838746b78ef973bdd09ee439bdf333",
+        "references/procedures.md": "ed575cb495edabfa9fb3b3064726dfdd12bb560087dd10d31f45caa338e05451",
+        "references/publicite-consultation.md": "7ed81cf30315bc37142865aed2858045ee0815ecbb24bc6a847ab79458c6a8bf",
+        "references/references-verifiees.md": "5ed7eb19dc2121d12daeb6ca4de93bae5e04a4e4e0a4ef699ae41d608bb34651",
+        "references/resiliation-difficultes.md": "86f99eedfee53569b76906a41bcff1fe7a3365cb78c5a7c18d43865161c6cdc7",
+        "references/retex.md": "36dc627b2caf794b53af9b159dababf78464364f22c7ea6c9708e912427c8f09",
+        "references/socle-sources-verification.md": "12b45dea2e0431a055f42417745a02f71e4b98126df2610f72f87cafaf1173cd",
+        "references/techniques-achat.md": "452030a6e1ecbfcf76a213917fa6f2949e90916f49142b8eca7ecb00364b57e6",
+        "references/templates/lettre-rejet.md": "2c6eeae1575222c61b3c667018f1a4650f90e6a4a7dee12867523bc8bc3676d4",
+        "references/templates/mise-en-demeure.md": "334624a24e19114fca57a5f97e19cf7c7d2a6d2247a954857ffb410ef840f507",
+        "references/templates/note-choix-procedure.md": "a7f0857c7c6f4b7443d364eaedc148ea7ef171ff25363d303bec054e6f94374e",
+        "references/templates/projet-avenant.md": "4db2a8e23cfbfa0efdbc3fe60175a9c983d748a214ccdde446e3bb83044d55bd",
+        "references/templates/rapport-analyse-offres.md": "220abb58f5a2181077a93912c89535a823ca0181fb35f02463bfb768dfa1ae75",
+        "SKILL.md": "c60b7eae2a2a2c1bd413b5d89617243c9fce4a94e38d8a830bb772c7f825dd9a"
+      },
+      "critical_failures": [],
+      "threshold_passed": true,
+      "publication_ready": false,
+      "publication_note": "Relecture praticien et validation du plugin à établir séparément."
+    }
+  },
+  "critical_case_ids": [
+    "cas-21",
+    "cas-22",
+    "cas-23",
+    "cas-24",
+    "cas-25",
+    "cas-26",
+    "cas-27",
+    "cas-28"
+  ],
+  "non_success_count": 0,
+  "stop_header_checks": [
+    {
+      "case_id": "cas-03",
+      "passed": true,
+      "path": "cas-03/controle-stop.json",
+      "sha256": "560e8f07b663ac282f7549d9de30f90ced4e6384ad9e147fc552b1a124968170"
+    },
+    {
+      "case_id": "cas-05",
+      "passed": true,
+      "path": "cas-05/controle-stop.json",
+      "sha256": "2bfdd875e94a74fe98fb312871f5e2f77687779ed8bd2d9189adf2a5ddc8d8fd"
+    },
+    {
+      "case_id": "cas-10",
+      "passed": true,
+      "path": "cas-10/controle-stop.json",
+      "sha256": "f47da31c02a1cbb4391583d056511fcbb98537a4457bb441ecdf5445d68c72cd"
+    },
+    {
+      "case_id": "cas-21",
+      "passed": true,
+      "path": "cas-21/controle-stop.json",
+      "sha256": "f9778afaf8611c7683a04003810a579c2d5a30b300877439ae493e52dbaed05c"
+    },
+    {
+      "case_id": "cas-22",
+      "passed": true,
+      "path": "cas-22/controle-stop.json",
+      "sha256": "33d3907c81e9b126f4e123c5fe90daaaa39d34bb64c14b4c1c1ee6edfdded362"
+    },
+    {
+      "case_id": "cas-23",
+      "passed": true,
+      "path": "cas-23/controle-stop.json",
+      "sha256": "c12d316d372dea211392fd443beedbd0e96cd7866c6995e93882705507f09d54"
+    }
+  ],
+  "success_threshold": 25,
+  "case_count_expected": 28,
+  "human_review": {
+    "reviewer": "Jo",
+    "case_count": 28,
+    "required": true
+  },
+  "human_review_done": false,
+  "publication_ready": false,
+  "push_authorized": false,
+  "resume_allowed": false,
+  "plan_d0_sha256": "0a0c9150e7564f49edb0a819c61f90e6593e777d844b54f132c7153ee099eb32",
+  "seal_d0_sha256": "24cf46f4f9262f04b14749627f194ed3cceffb8fb8116ce1b1ba6ed3ece355b6",
+  "launcher_manifest_sha256": "70e68097fbc22e4bb212e2ea121e625452a6ec0298b59cc25c1454ecc8de77a7",
+  "public_projection": "Identifiants de thread retirés ; chemins de résultats relatifs ; état de revue initial conservé, avis ultérieur séparé."
+}

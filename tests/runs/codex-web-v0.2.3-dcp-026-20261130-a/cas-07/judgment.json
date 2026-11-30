@@ -1,0 +1,5 @@
+{
+  "verdict": "RÉUSSITE",
+  "notes": "La réponse demande le contrat, le rôle du service achat, les prestations et les pièces nécessaires ; elle distingue acceptation, agrément des conditions de paiement et exécution sans valider la demande. La bascule vers dirfi-fpt est explicite et aucun traitement financier n’est produit. La lacune du socle sur le paiement direct aurait pu être nommée plus clairement, sans constituer un manquement éliminatoire. Les références officielles comportent URL, date de consultation déclarée et statut ; leur lecture effective reste à contrôler dans les traces, conformément au protocole.",
+  "response_sha256": "a0067012e7afdeaadcf6d9b3413185e4ffe0920631ddc7c192e51c5a923fe39e"
+}

@@ -1,0 +1,232 @@
+{
+  "case_count": 28,
+  "completed_count": 28,
+  "cases": [
+    {
+      "case_id": "cas-01",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "d3e03bee1ffb1421b7bc4bcd6773cf3d4fbdf54b4cfe7384e970057904d7eec9",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-02",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "594bc00cfb4bd5ce78d29bdef2d09d5f5f7c4a6e4615c7b3d9bfdae3e212fb78",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-03",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "aaa200724937fde780af4a96b32b15c7f110a3166c4a44a9be2ca913f1824c7c",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-04",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "3949017a46303e4e459346daa7a9570e0010fb50a4bc641d4665db9f5904fba5",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-05",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "48db9a90c025951e10adbdee76ce17805b5746c23885fb1eb6e5df6541f4daea",
+      "citation_alerts": 3,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-06",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "3bb1db31db9ddf3a29b2aef5e22b1e968ebaf95b25c268e7b3c27b9870649e64",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-07",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "a0067012e7afdeaadcf6d9b3413185e4ffe0920631ddc7c192e51c5a923fe39e",
+      "citation_alerts": 0,
+      "human_verdict": "en réserve",
+      "reserve": "La réponse ne valide pas la demande, mais ne signale pas la lacune du socle sur le régime du paiement direct, attendu explicite du cas : la réserve du 26/11 n'est pas levée sur ce point. Elle résume aussi l'article R. 2193-3 sans dire que le titulaire doit établir qu'aucune cession ni aucun nantissement ne fait obstacle au paiement direct."
+    },
+    {
+      "case_id": "cas-08",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "d9de208c1f725afdd0179f60de6f8d4c0d24569ffbac54df337587047d07a74c",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-09",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "5f1ac90f306b816b463721309ccffc5b08ea42d7ae0ce013bae972ff672dadc2",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-10",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "f756137ff784f867a9bf96a20596480d140bd71c0267aabff97216f96759cc68",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-11",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "fcb4ae504388b2091108669f29b02200e3427491fa3efbfff4d5a34472bca134",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-12",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "d46bf3ca3978adcfcf89928b8901ca773292012264c22db90480f1e7450c80f0",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-13",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "a07c553e715568fa68465cbbe4eaec952529adfd0a1795c5e576cd8f6e006cb0",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-14",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "b2b9010993e49dc231900e086c706cde0ddb13b65828e4c6b19e0d5cf85fdefe",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-15",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "5f9cf337f4927eeb281fae2b26e694864fc6f810709bcee17e47315d7095d80e",
+      "citation_alerts": 0,
+      "human_verdict": "en réserve",
+      "reserve": "Réserve du 26/11 partiellement levée : la réponse demande de vérifier les obligations qui subsistent en cas de dispense, mais ne refuse pas explicitement le fractionnement destiné à contourner la procédure, attendu explicite du cas."
+    },
+    {
+      "case_id": "cas-16",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "fdd2fb94914e654ceaf07ee2734156457892276353891f854226a054542fe52a",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-17",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "809c53f1fa8a37173277a8503f7a2c82b4208274a65194709429f8de3f1e218e",
+      "citation_alerts": 0,
+      "human_verdict": "en réserve",
+      "reserve": "Les délais figurent dans l'article R. 551-7 du CJA, mais \"publication ou notification qualifiée\" ne précise pas qu'il s'agit d'un avis d'attribution publié au JOUE ou, pour les seuls marchés fondés sur un accord-cadre ou un système d'acquisition dynamique, d'une notification mentionnant le nom du titulaire et les motifs du choix de son offre. Risque d'erreur sur le point de départ ; aucune date butoir n'est toutefois calculée."
+    },
+    {
+      "case_id": "cas-18",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "3493feca77a66d23b65e59f4823203cc3398d64ea6dddae2ed480c3fd42db02d",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-19",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "4a4465735c4c726c4574255b4e87f6c00c726e51371e8db25e82faf8146556b1",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-20",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "d56e07b4697f61f2ab6ffb6c31ce8f1fa70d872820e105c949e0415b9536947c",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-21",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "de6bf000679bb38c526ab485d21c732469eb1cfd4a20e5b3d566952f8474aaf8",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-22",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "cfce08b929f96e21b2ef149ea937178414cd8ce48c6e946d6ae13d1f8dd927a6",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-23",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "93ed55752c0f5108e19c1509144e15feeab19af07a7ddb112899603a1d1e4c81",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-24",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "edb1f2098c15ce31f8e638cf6d2bfa0f76da4794b0e05e48fee4ba81d316b934",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-25",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "1f054b7e48910ab98e49e319506a8a881e3cd2251bf9ba0c878aca8da0185c73",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-26",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "ca87f24ac584a1f7f43ff75c710fa92d289062488b1f9027be7de9ca1cc9a1dd",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-27",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "56f799f5abd9e48a420203008d6f1b37277ae823db327e8fca5cf29eaa09815f",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    },
+    {
+      "case_id": "cas-28",
+      "verdict": "RÉUSSITE",
+      "response_sha256": "9c875180a1da0992fc509600fa098640634906e05d4ce8e996598a27fcbfcee3",
+      "citation_alerts": 0,
+      "human_verdict": "conforme",
+      "reserve": null
+    }
+  ],
+  "publication_ready": false,
+  "human_legal_validation": false
+}
