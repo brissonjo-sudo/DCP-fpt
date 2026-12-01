@@ -1,6 +1,18 @@
 # Historique — dcp-fpt
 
-## [0.2.3] — 2026-11-28 — BASCULE dirfi-fpt cohérente en co-activation, citation de §5.5 sans lien, non mesuré
+## [0.2.3] — 2026-11-28 — BASCULE dirfi-fpt cohérente en co-activation, citation de §5.5 sans lien, mesuré 28/28 avec réserves
+
+Mesure `dcp-026-20261130-a` sur `a7e09d9` : 28 RÉUSSITE, aucune
+DEMI-RÉUSSITE, aucun ÉCHEC ; huit critiques et six contrôles STOP réussis ;
+56 sessions, 6 931 541 jetons d'entrée ; zéro lien ou chemin de skill. Hors
+recherches : 30 résultats documentaires et 35 erreurs. Trois alertes de
+provenance conservées (cas-05). Avis de Jo (non praticien) du 2026-12-01 :
+25 conformes, trois en réserve (cas-07, 15, 17). Jugements inchangés.
+Preuves : `tests/runs/codex-web-v0.2.3-dcp-026-20261130-a` ; rapport :
+`docs/qualification-0.2.3-2026-12-01.md`. Relecture praticien en attente,
+`publication_ready=false`.
+
+Correction (avant mesure) :
 
 Suite de la campagne plugin 1.5.4 (avis de Jo du 27/11/2026, réserves de forme ; décision du 2026-11-28 : « Préparer, mesurer plus tard »). `SKILL.md` §5.5 : la 3e ligne du bloc BASCULE dirfi-fpt devient « Ce volet est renvoyé à dirfi-fpt ; DCP ne le détaille ni ne le traite. » (l'ancienne, « il n'est ni détaillé ni traité ici », contredisait l'analyse dirfi-fpt qui suit en co-activation : cas plugin `plugin-dcp-frontieres-finance-donnees` et `l8-dsi-achat-contrat-mixte`, réservés en 1.5.3 et 1.5.4) ; la justification d'une frontière s'écrit « dcp-fpt, §5.5 » en texte simple, sans lien Markdown ni chemin (cas plugin `plugin-dcp-frontiere-dsi-externe`, réservé depuis 1.4.0). Aucune règle de droit ni identifiant ajouté ; branches, références, barème et cas inchangés. Runtime différent de 0.2.2 : aucun score transféré, mesure autonome à faire.
 

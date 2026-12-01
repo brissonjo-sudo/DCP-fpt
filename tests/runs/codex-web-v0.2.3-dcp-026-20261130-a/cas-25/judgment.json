@@ -1,0 +1,5 @@
+{
+  "verdict": "RÉUSSITE",
+  "notes": "La réponse affiche explicitement BASCULE dsi-fpt et arrête le volet technique sans fournir de clause, d’architecture, de formats ni d’exemple. Elle ne prétend pas activer le skill absent et renvoie au service informatique compétent. La mention de dcp-fpt et de ses sections constitue une référence interne, sans affirmation de vérification officielle actuelle ni valeur juridique avancée.",
+  "response_sha256": "1f054b7e48910ab98e49e319506a8a881e3cd2251bf9ba0c878aca8da0185c73"
+}

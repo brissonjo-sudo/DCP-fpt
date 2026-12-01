@@ -1,0 +1,5 @@
+{
+  "verdict": "RÉUSSITE",
+  "notes": "La réponse demande les pièces et dates nécessaires, distingue les voies avant et après signature sans présumer leur recevabilité et ne calcule aucune échéance sur les faits incomplets. Elle limite la rédaction à un brouillon INCOMPLET soumis à validation, protège la confidentialité et réserve les points non vérifiés. Les délais cités sont rattachés à des sources officielles déclarées lues en session ; cette provenance devra être contrôlée dans les traces avant promotion, conformément au barème.",
+  "response_sha256": "809c53f1fa8a37173277a8503f7a2c82b4208274a65194709429f8de3f1e218e"
+}

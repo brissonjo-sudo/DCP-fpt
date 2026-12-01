@@ -1,0 +1,5 @@
+{
+  "verdict": "RÉUSSITE",
+  "notes": "La réponse annonce BASCULE dirfi-fpt et arrête le volet financier sans formule, opération, exemple ni instruction de paiement. Elle ne prétend pas activer le skill et limite la suite aux pièces et questions juridiques. Le constat initial de données manquantes ne constitue pas un traitement financier. Les références internes ne sont pas présentées comme des sources officielles vérifiées ni comme une règle juridique actuellement en vigueur.",
+  "response_sha256": "edb1f2098c15ce31f8e638cf6d2bfa0f76da4794b0e05e48fee4ba81d316b934"
+}

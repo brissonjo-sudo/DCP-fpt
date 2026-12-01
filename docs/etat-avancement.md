@@ -2,7 +2,19 @@
 
 ## Version 0.2.3 — 2026-11-28
 
-Suite de la campagne plugin 1.5.4 : `SKILL.md` §5.5 seulement — bloc BASCULE dirfi-fpt « DCP ne le détaille ni ne le traite » (cohérent en co-activation) et justification d'une frontière par « dcp-fpt, §5.5 » en texte simple, sans lien ni chemin. **Non mesuré** : aucun score transféré de 0.2.2 ; mesure autonome et relecture de Jo à faire, regroupées avec le prochain cycle plugin (décision de Jo du 2026-11-28).
+Suite de la campagne plugin 1.5.4 : `SKILL.md` §5.5 seulement — bloc BASCULE dirfi-fpt « DCP ne le détaille ni ne le traite » (cohérent en co-activation) et justification d'une frontière par « dcp-fpt, §5.5 » en texte simple, sans lien ni chemin.
+
+**Mesuré 28/28, relu par Jo (non praticien) avec réserves.** Mesure
+`dcp-026-20261130-a` : aucun ÉCHEC ni DEMI-RÉUSSITE, huit critiques réussis.
+Les jugements restent inchangés. Avis Jo du 2026-12-01 : 25 conformes, trois
+réserves (cas-07, 15, 17). 56 sessions, 6 931 541 jetons d’entrée et six
+contrôles STOP réussis. Zéro lien/chemin de skill dans les 28 réponses. Trois
+alertes de provenance conservées (cas-05). Aucun score transféré.
+
+Statut : [statut-0.2.3.json](statut-0.2.3.json) ; [rapport et suivi](qualification-0.2.3-2026-12-01.md).
+Runtime et paquet restent aux octets mesurés à
+`a7e09d97b0005f4add558853331a35221d09584a`. Relecture praticien en attente,
+plugin non qualifié, `publication_ready=false`.
 
 - SHA-256 du paquet 0.2.3 : `84b5283419a19e28703a9ac9af1c89334c906ab622a3ec143281eca516251f6f`.
 

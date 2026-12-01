@@ -1,6 +1,9 @@
 # dcp-fpt — Direction de la commande publique en collectivité territoriale v0.2.3
 
-> **0.2.3 non mesuré** (campagne plugin 1.5.4 : bloc BASCULE dirfi-fpt cohérent en co-activation, « DCP ne le détaille ni ne le traite » ; justification d'une frontière par « dcp-fpt, §5.5 » en texte simple, sans lien ni chemin). Aucun score transféré de 0.2.2 ; mesure autonome à faire.
+> **0.2.3 mesuré : 28/28, relu par Jo (non praticien) avec réserves** (campagne plugin 1.5.4 : bloc BASCULE dirfi-fpt « DCP ne le détaille ni ne le traite », pour la cohérence en co-activation, non mesurée ici ; justification d'une frontière par « dcp-fpt, §5.5 » en texte simple, sans lien ni chemin).
+> Aucun ÉCHEC ni DEMI-RÉUSSITE ; trois réserves humaines (cas-07, 15, 17) ; trois alertes de provenance (cas-05). Relecture praticien en attente, `publication_ready=false`.
+> Zéro lien ou chemin de skill dans les 28 réponses. Aucun score historique transféré.
+> [Rapport et suivi 0.2.3](docs/qualification-0.2.3-2026-12-01.md) · [statut](docs/statut-0.2.3.json) · [preuves](tests/runs/codex-web-v0.2.3-dcp-026-20261130-a/summary.json).
 
 > **0.2.2 mesuré : 27/28, relu par Jo (non praticien) avec réserves** (suite de DCP-021 : après un échec de lecture, aucun texte, article, identifiant, lien ni conséquence qualifiée n'est nommé ; risques du bloc STOP égalité présentés comme points à qualifier ; bloc BASCULE dirfi-fpt sans liste illustrative).
 > Aucun ÉCHEC ; une DEMI-RÉUSSITE non critique (cas-15) ; trois réserves humaines (cas-07, 12, 15). Relecture praticien en attente, `publication_ready=false`.
