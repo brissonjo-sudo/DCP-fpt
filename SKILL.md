@@ -13,9 +13,9 @@ description: >-
   police municipale (dpm-fpt), les concessions et délégations de service public.
 ---
 
-# Skill : dcp-fpt (v0.2.3)
+# Skill : dcp-fpt (v0.2.4)
 
-> Métadonnées — version : **0.2.3** · langue : français · statut : **non mesuré, non relu par un praticien**.
+> Métadonnées — version : **0.2.4** · langue : français · statut : **non mesuré, non relu par un praticien**.
 > Aide à la décision ; aucune réponse ne vaut autorisation de signer ni source autonome de droit positif.
 
 ## 1. Déclenchement
@@ -228,6 +228,14 @@ CCAG effectivement incorporé ; référence réservée ou doctrine non ouverte.
 Une décision se cite avec juridiction, date et numéro obtenus du registre,
 jamais par son seul nom d'usage. Ne pas reprendre de citation littérale ni
 de portée réservée sans nouvelle lecture officielle.
+
+**Données publiques.** Pour l'état administratif d'un candidat, d'un titulaire
+ou d'un sous-traitant, appeler l'outil `entreprise` du serveur MCP
+`donnees-publiques` s'il est disponible, après tout STOP ; sinon, ne rien
+affirmer de cet état. Citer la source, la date d'interrogation et le millésime
+s'il est donné. Ce sont des données, pas des règles : ne jamais conclure de ce
+seul outil à la capacité, à la régularité ou à l'exclusion d'une entreprise. Si
+`personne_physique` vaut `true`, cadrage `dpo-ct` avant toute réutilisation.
 
 ### 5.5 Frontières opposables
 

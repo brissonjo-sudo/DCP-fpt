@@ -1,4 +1,12 @@
-# État d'avancement — dcp-fpt v0.2.3
+# État d'avancement — dcp-fpt v0.2.4
+
+## Version 0.2.4 — 2026-12-22
+
+Candidate non publiée, **non mesurée**. `SKILL.md` §5.4 seulement : consigne d'usage de
+l'outil `entreprise` du serveur MCP `donnees-publiques` (état administratif d'une
+entreprise, sans conclusion sur sa capacité). Aucun score transféré.
+
+- SHA-256 du paquet 0.2.4 : `47646765be0044125e14ba54c1771fd97d408324b6f4ed52a493d7c17abd5d95`.
 
 ## Version 0.2.3 — 2026-11-28
 
