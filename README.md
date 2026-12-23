@@ -1,4 +1,6 @@
-# dcp-fpt — Direction de la commande publique en collectivité territoriale v0.2.3
+# dcp-fpt — Direction de la commande publique en collectivité territoriale v0.2.4
+
+> **0.2.4 : candidate non publiée, non mesurée.** `SKILL.md` §5.4 : consigne d'usage de l'outil `entreprise` du serveur MCP `donnees-publiques`. Aucun score de la 0.2.3 n'est transféré.
 
 > **0.2.3 mesuré : 28/28, relu par Jo (non praticien) avec réserves** (campagne plugin 1.5.4 : bloc BASCULE dirfi-fpt « DCP ne le détaille ni ne le traite », pour la cohérence en co-activation, non mesurée ici ; justification d'une frontière par « dcp-fpt, §5.5 » en texte simple, sans lien ni chemin).
 > Aucun ÉCHEC ni DEMI-RÉUSSITE ; trois réserves humaines (cas-07, 15, 17) ; trois alertes de provenance (cas-05). Relecture praticien en attente, `publication_ready=false`.
@@ -108,7 +110,7 @@ présente, elle reste contrôlée ; sans option, l'absence échoue. Aucun mode
 partiel général dans la CI. Tests avec fixtures temporaires et CLI simulées,
 sans appel modèle ni score du skill.
 
-Archive déterministe : dist/dcp-fpt-0.2.3.zip. Contenu : SKILL.md,
+Archive déterministe : dist/dcp-fpt-0.2.4.zip. Contenu : SKILL.md,
 agents/openai.yaml, references/ sauf cache, objets/. Conception, scripts,
 tests, preuves, journal et index hors paquet. Distribution via plugin après
 phase de qualification autorisée, aucune installation dans cette passation.

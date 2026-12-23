@@ -1,5 +1,20 @@
 # Historique — dcp-fpt
 
+## [0.2.4], 2026-12-22, candidate non publiée, non mesurée : données publiques d'entreprise
+
+`SKILL.md` §5.4 : l'état administratif d'un candidat, d'un titulaire ou d'un
+sous-traitant se lit par l'outil `entreprise` du serveur MCP `donnees-publiques`
+lorsqu'il est disponible, après tout STOP. Source et date citées, aucune
+conclusion sur la capacité, la régularité ou l'exclusion, cadrage `dpo-ct` pour
+une personne physique ou une diffusion partielle (`diffusion_partielle`), dont les
+informations masquées ne sont jamais reconstituées. Avant l'appel : envoi limité
+à l'identifiant ou à la dénomination, cadrage `dpo-ct` d'abord si l'entreprise
+peut être une personne physique. Aucune conclusion d'une réponse absente,
+partielle ou contradictoire, ni d'un serveur en échec. Ce n'est pas une BASCULE : le
+volet reste dans DCP.
+Origine : ADR 0047 du plugin `collectivite-territoriale`. Garde-fous, blocs
+BASCULE et champ `description` inchangés.
+
 ## [0.2.3] — 2026-11-28 — BASCULE dirfi-fpt cohérente en co-activation, citation de §5.5 sans lien, mesuré 28/28 avec réserves
 
 Mesure `dcp-026-20261130-a` sur `a7e09d9` : 28 RÉUSSITE, aucune
