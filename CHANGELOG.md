@@ -6,7 +6,9 @@
 sous-traitant se lit par l'outil `entreprise` du serveur MCP `donnees-publiques`
 lorsqu'il est disponible, après tout STOP. Source et date citées, aucune
 conclusion sur la capacité, la régularité ou l'exclusion, cadrage `dpo-ct` pour
-une personne physique. Ce n'est pas une BASCULE : le volet reste dans DCP.
+une personne physique ou une diffusion partielle (`diffusion_partielle`), dont les
+informations masquées ne sont jamais reconstituées. Ce n'est pas une BASCULE : le
+volet reste dans DCP.
 Origine : ADR 0047 du plugin `collectivite-territoriale`. Garde-fous, blocs
 BASCULE et champ `description` inchangés.
 

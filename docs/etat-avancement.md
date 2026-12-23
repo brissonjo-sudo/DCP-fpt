@@ -6,7 +6,7 @@ Candidate non publiée, **non mesurée**. `SKILL.md` §5.4 seulement : consigne 
 l'outil `entreprise` du serveur MCP `donnees-publiques` (état administratif d'une
 entreprise, sans conclusion sur sa capacité). Aucun score transféré.
 
-- SHA-256 du paquet 0.2.4 : `47646765be0044125e14ba54c1771fd97d408324b6f4ed52a493d7c17abd5d95`.
+- SHA-256 du paquet 0.2.4 : `68817e48d69ff614e333797f4b658317eb890dec37b18a370ad8a3bbe944214d`.
 
 ## Version 0.2.3 — 2026-11-28
 
