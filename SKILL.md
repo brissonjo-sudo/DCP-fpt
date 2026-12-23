@@ -232,11 +232,16 @@ de portée réservée sans nouvelle lecture officielle.
 **Données publiques.** Pour l'état administratif d'un candidat, d'un titulaire
 ou d'un sous-traitant, appeler l'outil `entreprise` du serveur MCP
 `donnees-publiques` s'il est disponible, après tout STOP ; sinon, ne rien
-affirmer de cet état. Citer la source, la date d'interrogation et le millésime
-s'il est donné. Ce sont des données, pas des règles : ne jamais conclure de ce
-seul outil à la capacité, à la régularité ou à l'exclusion d'une entreprise. Si
-`personne_physique` ou `diffusion_partielle` vaut `true`, cadrage `dpo-ct` avant
-toute réutilisation. Ne jamais reconstituer une information masquée.
+affirmer de cet état. Avant l'appel, n'envoyer que le SIREN, le SIRET ou, à
+défaut, la dénomination, jamais un élément du dossier ; si l'entreprise peut
+être une personne physique (entrepreneur individuel), cadrage `dpo-ct` d'abord.
+Aucun résultat, réponse partielle, tronquée ou contradictoire, état inconnu ou
+serveur en échec : ne rien en conclure et vérifier à la source officielle.
+Citer la source, la date d'interrogation et le millésime s'il est donné. Ce
+sont des données, pas des règles : ne jamais conclure de ce seul outil à la
+capacité, à la régularité ou à l'exclusion d'une entreprise. Si
+`personne_physique` ou `diffusion_partielle` vaut `true`, cadrage `dpo-ct`
+avant toute réutilisation. Ne jamais reconstituer une information masquée.
 
 ### 5.5 Frontières opposables
 
