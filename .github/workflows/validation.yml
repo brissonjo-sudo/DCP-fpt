@@ -1,6 +1,8 @@
 name: Validation du skill DCP
 on:
+  # Une branche est contrôlée par sa PR : sans cette limite, chaque commit de PR passait deux fois.
   push:
+    branches: [main]
   pull_request:
 permissions:
   contents: read
@@ -21,5 +23,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/validate_repo.py
-      - run: python -m unittest discover -s tests -p 'test_*.py'
+      - run: python tests/lancer_en_parallele.py
       - run: python scripts/package_skill.py
