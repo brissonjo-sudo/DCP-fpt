@@ -1,5 +1,10 @@
 # Historique — dcp-fpt
 
+## [Non publié]
+
+Outillage seul, skill inchangé : les tests passent en parallèle en CI (`tests/lancer_en_parallele.py`,
+mêmes tests), et un commit de PR n'est plus contrôlé deux fois (`push` limité à `main`).
+
 ## [0.2.3] — 2026-11-28 — BASCULE dirfi-fpt cohérente en co-activation, citation de §5.5 sans lien, mesuré 28/28 avec réserves
 
 Mesure `dcp-026-20261130-a` sur `a7e09d9` : 28 RÉUSSITE, aucune
