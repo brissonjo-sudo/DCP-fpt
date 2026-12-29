@@ -233,15 +233,24 @@ de portée réservée sans nouvelle lecture officielle.
 ou d'un sous-traitant, appeler l'outil `entreprise` du serveur MCP
 `donnees-publiques` s'il est disponible, après tout STOP ; sinon, ne rien
 affirmer de cet état. Avant l'appel, n'envoyer que le SIREN, le SIRET ou, à
-défaut, la dénomination, jamais un élément du dossier ; si l'entreprise peut
-être une personne physique (entrepreneur individuel), cadrage `dpo-ct` d'abord.
-Aucun résultat, réponse partielle, tronquée ou contradictoire, état inconnu ou
-serveur en échec : ne rien en conclure et vérifier à la source officielle.
-Citer la source, la date d'interrogation et le millésime s'il est donné. Ce
-sont des données, pas des règles : ne jamais conclure de ce seul outil à la
-capacité, à la régularité ou à l'exclusion d'une entreprise. Si
-`personne_physique` ou `diffusion_partielle` vaut `true`, cadrage `dpo-ct`
-avant toute réutilisation. Ne jamais reconstituer une information masquée.
+défaut, la dénomination, jamais un élément du dossier ; si l'entreprise est ou
+peut être une personne physique (entrepreneur individuel), ou si son identité
+ou sa nature est incertaine, cadrage `dpo-ct` d'abord ; sans cadrage favorable,
+aucun appel, ni à cet outil ni à un service de repli. Avant d'attribuer un état
+à l'entreprise du dossier, faire confirmer son SIREN ou son SIRET, même si la
+recherche par nom ne rend qu'un résultat. Distinguer l'unité légale de
+l'établissement : l'état de l'une ne vaut pas pour l'autre, et un établissement
+non retrouvé reste non vérifié. Lire toutes les alertes. Aucun résultat,
+plusieurs résultats possibles, réponse partielle, tronquée ou contradictoire,
+état inconnu ou serveur en échec : ne rien en conclure et vérifier à la source
+officielle. Citer la source, la date d'interrogation et la date de mise à jour
+de la fiche si elle est donnée, sans reproduire une adresse de recherche qui
+contient le nom ou le numéro de l'entreprise. Ce sont des données, pas des
+règles : ne jamais conclure de ce seul outil à la capacité, à la régularité ou
+à l'exclusion d'une entreprise. Si la réponse ou l'un de ses résultats signale
+une personne physique ou une diffusion partielle, cadrage `dpo-ct` avant toute
+réutilisation ; l'absence de ce signal ne prouve pas l'absence de risque. Ne
+jamais reconstituer une information masquée.
 
 ### 5.5 Frontières opposables
 

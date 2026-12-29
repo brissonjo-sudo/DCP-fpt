@@ -20,6 +20,10 @@ volet reste dans DCP.
 Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 à l'origine). Le
 serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la consigne
 s'abstient. Garde-fous, blocs BASCULE et champ `description` inchangés.
+Relecture du 30/12/2026 : SIREN ou SIRET confirmé avant d'attribuer un état,
+unité légale distinguée de l'établissement ; aucun appel sans cadrage `dpo-ct`
+favorable si l'identité ou la nature de l'entreprise est incertaine ; pas
+d'adresse de recherche identifiante dans la réponse.
 
 ## [0.2.3] — 2026-11-28 — BASCULE dirfi-fpt cohérente en co-activation, citation de §5.5 sans lien, mesuré 28/28 avec réserves
 
