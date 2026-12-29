@@ -101,7 +101,7 @@ Python 3.11 ou ultérieur, sans bibliothèque tierce, depuis le dépôt :
 
 ```powershell
 python scripts/validate_repo.py
-python -m unittest discover -s tests -p 'test_*.py'
+python tests/lancer_en_parallele.py
 python scripts/package_skill.py
 ```
 

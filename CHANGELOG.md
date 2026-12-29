@@ -1,5 +1,10 @@
 # Historique — dcp-fpt
 
+## [Non publié]
+
+Outillage seul, skill inchangé : les tests passent en parallèle en CI (`tests/lancer_en_parallele.py`,
+mêmes tests), et un commit de PR n'est plus contrôlé deux fois (`push` limité à `main`).
+
 ## [0.2.4], 2026-12-22, candidate non publiée, non mesurée : données publiques d'entreprise
 
 `SKILL.md` §5.4 : l'état administratif d'un candidat, d'un titulaire ou d'un
@@ -12,8 +17,9 @@ informations masquées ne sont jamais reconstituées. Avant l'appel : envoi limi
 peut être une personne physique. Aucune conclusion d'une réponse absente,
 partielle ou contradictoire, ni d'un serveur en échec. Ce n'est pas une BASCULE : le
 volet reste dans DCP.
-Origine : ADR 0047 du plugin `collectivite-territoriale`. Garde-fous, blocs
-BASCULE et champ `description` inchangés.
+Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 à l'origine). Le
+serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la consigne
+s'abstient. Garde-fous, blocs BASCULE et champ `description` inchangés.
 
 ## [0.2.3] — 2026-11-28 — BASCULE dirfi-fpt cohérente en co-activation, citation de §5.5 sans lien, mesuré 28/28 avec réserves
 
