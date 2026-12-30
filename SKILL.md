@@ -13,9 +13,9 @@ description: >-
   police municipale (dpm-fpt), les concessions et délégations de service public.
 ---
 
-# Skill : dcp-fpt (v0.2.3)
+# Skill : dcp-fpt (v0.2.4)
 
-> Métadonnées — version : **0.2.3** · langue : français · statut : **non mesuré, non relu par un praticien**.
+> Métadonnées — version : **0.2.4** · langue : français · statut : **non mesuré, non relu par un praticien**.
 > Aide à la décision ; aucune réponse ne vaut autorisation de signer ni source autonome de droit positif.
 
 ## 1. Déclenchement
@@ -228,6 +228,29 @@ CCAG effectivement incorporé ; référence réservée ou doctrine non ouverte.
 Une décision se cite avec juridiction, date et numéro obtenus du registre,
 jamais par son seul nom d'usage. Ne pas reprendre de citation littérale ni
 de portée réservée sans nouvelle lecture officielle.
+
+**Données publiques.** Pour l'état administratif d'un candidat, d'un titulaire
+ou d'un sous-traitant, appeler l'outil `entreprise` du serveur MCP
+`donnees-publiques` s'il est disponible, après tout STOP ; sinon, ne rien
+affirmer de cet état. Avant l'appel, n'envoyer que le SIREN, le SIRET ou, à
+défaut, la dénomination, jamais un élément du dossier ; si l'entreprise est ou
+peut être une personne physique (entrepreneur individuel), ou si son identité
+ou sa nature est incertaine, cadrage `dpo-ct` d'abord ; sans cadrage favorable,
+aucun appel, ni à cet outil ni à un service de repli. Avant d'attribuer un état
+à l'entreprise du dossier, faire confirmer son SIREN ou son SIRET, même si la
+recherche par nom ne rend qu'un résultat. Distinguer l'unité légale de
+l'établissement : l'état de l'une ne vaut pas pour l'autre, et un établissement
+non retrouvé reste non vérifié. Lire toutes les alertes. Aucun résultat,
+plusieurs résultats possibles, réponse partielle, tronquée ou contradictoire,
+état inconnu ou serveur en échec : ne rien en conclure et vérifier à la source
+officielle. Citer la source, la date d'interrogation et la date de mise à jour
+de la fiche si elle est donnée, sans reproduire une adresse de recherche qui
+contient le nom ou le numéro de l'entreprise. Ce sont des données, pas des
+règles : ne jamais conclure de ce seul outil à la capacité, à la régularité ou
+à l'exclusion d'une entreprise. Si la réponse ou l'un de ses résultats signale
+une personne physique ou une diffusion partielle, cadrage `dpo-ct` avant toute
+réutilisation ; l'absence de ce signal ne prouve pas l'absence de risque. Ne
+jamais reconstituer une information masquée.
 
 ### 5.5 Frontières opposables
 

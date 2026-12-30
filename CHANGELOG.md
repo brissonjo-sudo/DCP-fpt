@@ -5,6 +5,28 @@
 Outillage seul, skill inchangé : les tests passent en parallèle en CI (`tests/lancer_en_parallele.py`,
 mêmes tests), et un commit de PR n'est plus contrôlé deux fois (`push` limité à `main`).
 
+## [0.2.4], 2026-12-22, candidate non publiée, non mesurée : données publiques d'entreprise
+
+`SKILL.md` §5.4 : l'état administratif d'un candidat, d'un titulaire ou d'un
+sous-traitant se lit par l'outil `entreprise` du serveur MCP `donnees-publiques`
+lorsqu'il est disponible, après tout STOP. Source et date citées, aucune
+conclusion sur la capacité, la régularité ou l'exclusion, cadrage `dpo-ct` pour
+une personne physique ou une diffusion partielle (`diffusion_partielle`), dont les
+informations masquées ne sont jamais reconstituées. Avant l'appel : envoi limité
+à l'identifiant ou à la dénomination, cadrage `dpo-ct` d'abord si l'entreprise
+peut être une personne physique. Aucune conclusion d'une réponse absente,
+partielle ou contradictoire, ni d'un serveur en échec. Ce n'est pas une BASCULE : le
+volet reste dans DCP.
+Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 à l'origine). Le
+serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la consigne
+s'abstient. Garde-fous, blocs BASCULE et champ `description` inchangés.
+Relecture du 30/12/2026 : SIREN ou SIRET confirmé avant d'attribuer un état,
+unité légale distinguée de l'établissement ; aucun appel sans cadrage `dpo-ct`
+favorable si l'identité ou la nature de l'entreprise est incertaine ; pas
+d'adresse de recherche identifiante dans la réponse.
+`tests/cas-donnees-publiques.json` : onze cas sur retours d'outil fictifs,
+écrits et non joués, hors de la suite figée et de son seuil.
+
 ## [0.2.3] — 2026-11-28 — BASCULE dirfi-fpt cohérente en co-activation, citation de §5.5 sans lien, mesuré 28/28 avec réserves
 
 Mesure `dcp-026-20261130-a` sur `a7e09d9` : 28 RÉUSSITE, aucune
