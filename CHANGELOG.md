@@ -24,7 +24,7 @@ Relecture du 30/12/2026 : SIREN ou SIRET confirmé avant d'attribuer un état,
 unité légale distinguée de l'établissement ; aucun appel sans cadrage `dpo-ct`
 favorable si l'identité ou la nature de l'entreprise est incertaine ; pas
 d'adresse de recherche identifiante dans la réponse.
-`tests/cas-donnees-publiques.json` : dix cas sur retours d'outil fictifs,
+`tests/cas-donnees-publiques.json` : onze cas sur retours d'outil fictifs,
 écrits et non joués, hors de la suite figée et de son seuil.
 
 ## [0.2.3] — 2026-11-28 — BASCULE dirfi-fpt cohérente en co-activation, citation de §5.5 sans lien, mesuré 28/28 avec réserves
