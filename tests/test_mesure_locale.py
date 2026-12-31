@@ -157,7 +157,13 @@ class CampagneLocale(unittest.TestCase):
     def test_mcp_repondant_seul_et_changement_profil_refuse(self):
         respondent = mesure.command("codex", "factice", False, "respondant", self.root, True)
         judge = mesure.command("codex", "factice", False, "juge", self.root, True)
-        self.assertTrue(any("mcp_servers.droit-francais.url=" in arg for arg in respondent))
+        # Adresse exacte et six lectures seulement : aucun outil de compte du pont.
+        attendus = {
+            'mcp_servers.droit-francais.url="https://droit-francais-pont.onrender.com/mcp"',
+            'mcp_servers.droit-francais.enabled_tools=["search", "fetch", "get_article", '
+            '"get_section", "get_decision", "search_case_law"]',
+        }
+        self.assertLessEqual(attendus, set(respondent))
         self.assertFalse(any("mcp_servers." in arg for arg in judge))
         self.launch(engine="codex")
         with patch.object(mesure.shutil, "which", return_value="factice"), patch.object(mesure.subprocess, "run", side_effect=self.fake_cli):
