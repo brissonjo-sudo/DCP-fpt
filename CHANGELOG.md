@@ -5,6 +5,11 @@
 Outillage seul, skill inchangé : les tests passent en parallèle en CI (`tests/lancer_en_parallele.py`,
 mêmes tests), et un commit de PR n'est plus contrôlé deux fois (`push` limité à `main`).
 
+Outillage de mesure : `scripts/mesure_locale.py --mcp` vise le pont
+`droit-francais-pont`, l'ancien service `droit-francais-skill` étant supprimé depuis le
+2026-12-31. Le compte connecté doit avoir enregistré ses clés PISTE sur le pont. Un kit
+exporté avant ce changement porte l'empreinte de l'ancien script.
+
 ## [0.2.3] — 2026-11-28 — BASCULE dirfi-fpt cohérente en co-activation, citation de §5.5 sans lien, mesuré 28/28 avec réserves
 
 Mesure `dcp-026-20261130-a` sur `a7e09d9` : 28 RÉUSSITE, aucune
