@@ -170,7 +170,7 @@ def command(engine: str, model: str, web: bool, role: str, workspace: Path, mcp:
     platform_config = ["-c", 'windows.sandbox="elevated"'] if sys.platform == "win32" else []
     mcp_config = []
     if mcp and role == "respondant":
-        public = {"url": "https://droit-francais-skill.onrender.com/mcp", "required": True,
+        public = {"url": "https://droit-francais-pont.onrender.com/mcp", "required": True,
                   "startup_timeout_sec": 40, "tool_timeout_sec": 60,
                   "enabled_tools": ["search", "fetch", "get_article", "get_section", "get_decision", "search_case_law"],
                   "oauth.client_id": "tpc_gCoyj4qPSuyrg1ZZWDyp4D", "oauth.callback_port": 44956}
